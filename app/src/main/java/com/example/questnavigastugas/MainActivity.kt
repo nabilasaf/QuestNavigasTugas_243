@@ -12,6 +12,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.questnavigastugas.View.HalamanUtama
+import com.example.questnavigastugas.View.TampilData
 import com.example.questnavigastugas.ui.theme.QuestNavigasTugasTheme
 
 class MainActivity : ComponentActivity() {
