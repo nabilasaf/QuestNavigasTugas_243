@@ -25,6 +25,7 @@ class MainActivity : ComponentActivity() {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Formulir(
                         modifier = Modifier.padding(innerPadding),
+                        onBackBtnClick = {}
                     )
                 }
             }

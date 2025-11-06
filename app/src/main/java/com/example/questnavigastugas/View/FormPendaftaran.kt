@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.selection.selectable
+import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -36,7 +37,8 @@ import com.example.questnavigastugas.R
 @OptIn (ExperimentalMaterial3Api::class)
 
 @Composable
-fun Formulir (modifier: Modifier) {
+fun Formulir (modifier: Modifier,
+              onBackBtnClick:()-> Unit) {
     var textNama by remember { mutableStateOf(value = " ") }
     var textAlamat by remember { mutableStateOf(value = " ") }
     var textJK by remember { mutableStateOf(value = " ") }
@@ -160,6 +162,14 @@ fun Formulir (modifier: Modifier) {
                 label = {Text(text = "Alamat",
                     modifier = Modifier.padding(start = 5.dp))},
                 onValueChange = {})
+            Spacer(modifier= Modifier.height(height = 10.dp))
+            Button(
+                modifier = Modifier.padding(horizontal = 50.dp)
+                    .width(width = 500.dp),
+                onClick = onBackBtnClick
+            ) {
+                Text(stringResource(id = R.string.kembali))
+            }
         }
     }
 }
