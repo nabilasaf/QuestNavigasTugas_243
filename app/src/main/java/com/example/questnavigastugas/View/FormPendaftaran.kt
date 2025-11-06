@@ -44,7 +44,7 @@ fun Formulir (modifier: Modifier) {
         verticalArrangement = Arrangement.Center) {
         Box(modifier = Modifier
             .fillMaxWidth()
-            .background(color = Color.Magenta)
+            .background(color = Color.Cyan)
             .padding(top = 70.dp)
         ) {
             Text(text = stringResource(id = R.string.form),
@@ -52,7 +52,7 @@ fun Formulir (modifier: Modifier) {
                 fontSize = 30.sp,
                 fontWeight = FontWeight.Bold,
                 fontFamily = FontFamily.Serif,
-                color = Color.White,
+                color = Color.Black,
             )
         }
     }
