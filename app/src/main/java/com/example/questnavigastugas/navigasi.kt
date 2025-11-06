@@ -40,7 +40,12 @@ fun DataApp (
                     OnFormBtnClick = { Navigasi.Fromulir.name}
                 )
             }
-
+            composable (route = Navigasi.Fromulir.name){
+                Formulir(
+                    OnBackBtnClick = {cancelAndBackToDetail(navController)
+                    }
+                )
+            }
         }
     }
 }
