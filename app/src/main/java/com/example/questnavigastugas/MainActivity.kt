@@ -22,9 +22,10 @@ class MainActivity : ComponentActivity() {
         setContent {
             QuestNavigasTugasTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    HalamanUtama(
+                    TampilData(
                         modifier = Modifier.padding(innerPadding),
-                        OnSubmitBtnClick = {}
+                        onformBtnClick = {},
+                        onBackBtnClick = {}
                     )
                 }
             }
