@@ -89,6 +89,14 @@ fun Formulir (modifier: Modifier) {
                     modifier = Modifier.padding(start = 5.dp))},
                 onValueChange = {
                 })
+            Spacer(modifier= Modifier.height(height = 10.dp))
+            Text(text = stringResource(id = R.string.jenis_kelamin),
+                fontSize = 20.sp,
+                fontFamily = FontFamily.Serif,
+                fontWeight = FontWeight.Bold,
+                color = Color.Black,
+                modifier = Modifier.padding(top = 10.dp)
+                    .padding(horizontal = 20.dp))
         }
     }
 }
