@@ -79,6 +79,14 @@ fun TampilData (
                     HorizontalDivider(thickness = 1.dp, color = Color.Black)
                 }
             }
+            Spacer(modifier = Modifier.height(height = 30.dp))
+            Button(
+                modifier = Modifier.padding(horizontal = 50.dp)
+                    .width(width = 450.dp),
+                onClick = onBackBtnClick
+            ) {
+                Text(stringResource(id = R.string.back))
+            }
 
         }
     }
