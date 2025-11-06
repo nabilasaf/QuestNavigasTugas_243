@@ -50,3 +50,10 @@ fun DataApp (
     }
 }
 
+private fun cancelAndBackToHalaman(navController: NavHostController){
+    navController.popBackStack(Navigasi.Halaman.name, inclusive = false)
+}
+
+private fun cancelAndBackToDetail(navController: NavHostController){
+    navController.popBackStack(Navigasi.Detail.name, inclusive = false)
+}
