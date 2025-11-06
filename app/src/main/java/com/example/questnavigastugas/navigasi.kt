@@ -27,25 +27,25 @@ fun DataApp (
             startDestination = Navigasi.Halaman.name,
             modifier = Modifier.padding(isiRuang)
         ) {
-            composable(route = Navigasi.Halaman.name) {
-                HalamanUtama(
-                    OnSubmitBtnClick = {
-                        navController.navigate(Navigasi.Detail.name)
-                    }
-                )
-            }
-            composable (route = Navigasi.Detail.name){
-                TampilData(
-                    OnBackBtnClick = {cancelAndBackToHalaman(navController)},
-                    OnFormBtnClick = { Navigasi.Fromulir.name}
-                )
-            }
-            composable (route = Navigasi.Fromulir.name){
-                Formulir(
-                    OnBackBtnClick = {cancelAndBackToDetail(navController)
-                    }
-                )
-            }
+            //composable(route = Navigasi.Halaman.name) {
+                //HalamanUtama(
+                    //OnSubmitBtnClick = {
+                  //      navController.navigate(Navigasi.Detail.name)
+                //    }
+              //  )
+            //}
+            //composable (route = Navigasi.Detail.name){
+                //TampilData(
+                  //  OnBackBtnClick = {cancelAndBackToHalaman(navController)},
+                //    OnFormBtnClick = { Navigasi.Fromulir.name}
+              //  )
+            //}
+            //composable (route = Navigasi.Fromulir.name){
+                //Formulir(
+                  //  OnBackBtnClick = {cancelAndBackToDetail(navController)
+                    //}
+                //)
+           // }
         }
     }
 }
