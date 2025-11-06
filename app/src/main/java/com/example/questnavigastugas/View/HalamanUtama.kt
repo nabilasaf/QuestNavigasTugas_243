@@ -9,7 +9,10 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardColors
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -70,6 +73,12 @@ fun HalamanUtama (
                     fontSize =20.sp,
                     fontFamily = FontFamily.Serif,
                     color = Color.Black)
+            }
+            Spacer(modifier = Modifier.height(height = 20.dp))
+            Button(modifier = Modifier.padding(horizontal = 50.dp)
+                .width(width = 450.dp),
+                onClick = OnSubmitBtnClick) {
+                Text(stringResource(id = R.string.submit))
             }
         }
 
