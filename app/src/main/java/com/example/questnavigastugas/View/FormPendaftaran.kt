@@ -68,6 +68,15 @@ fun Formulir (modifier: Modifier) {
             .padding(all = 20.dp),
 
             colors = CardDefaults.cardColors(
-                containerColor = Color.White)) {}
+                containerColor = Color.White)) {
+            Spacer(modifier= Modifier.height(height = 20.dp))
+            Text(text = stringResource(id = R.string.nama_lengkap),
+                fontSize = 20.sp,
+                fontFamily = FontFamily.Serif,
+                fontWeight = FontWeight.Bold,
+                color = Color.Black,
+                modifier = Modifier.padding(top = 10.dp)
+                    .padding(horizontal = 20.dp))
+        }
     }
 }
