@@ -52,13 +52,13 @@ fun Formulir (modifier: Modifier,
     val gender:List<String> = listOf("Laki-laki","Perempuan")
     var status: List<String> = listOf("Janda","Lajang","Duda","Menikah")
 
-    Column (modifier = Modifier.padding(top = 50.dp)
+    Column (modifier = Modifier
         .fillMaxWidth(),
         verticalArrangement = Arrangement.Center) {
         Box(modifier = Modifier
             .fillMaxWidth()
             .background(color = Color.Cyan)
-            .padding(top = 70.dp)
+            .padding(top = 50.dp)
         ) {
             Text(text = stringResource(id = R.string.form),
                 modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp),

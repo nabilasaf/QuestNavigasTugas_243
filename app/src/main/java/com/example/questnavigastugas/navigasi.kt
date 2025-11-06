@@ -8,6 +8,9 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import com.example.questnavigastugas.View.Formulir
+import com.example.questnavigastugas.View.HalamanUtama
+import com.example.questnavigastugas.View.TampilData
 
 enum class Navigasi {
     Halaman,
@@ -27,25 +30,26 @@ fun DataApp (
             startDestination = Navigasi.Halaman.name,
             modifier = Modifier.padding(isiRuang)
         ) {
-            //composable(route = Navigasi.Halaman.name) {
-                //HalamanUtama(
-                    //OnSubmitBtnClick = {
-                  //      navController.navigate(Navigasi.Detail.name)
-                //    }
-              //  )
-            //}
-            //composable (route = Navigasi.Detail.name){
-                //TampilData(
-                  //  OnBackBtnClick = {cancelAndBackToHalaman(navController)},
-                //    OnFormBtnClick = { Navigasi.Fromulir.name}
-              //  )
-            //}
-            //composable (route = Navigasi.Fromulir.name){
-                //Formulir(
-                  //  OnBackBtnClick = {cancelAndBackToDetail(navController)
-                    //}
-                //)
-           // }
+            composable(route = Navigasi.Halaman.name) {
+                HalamanUtama (
+                    OnSubmitBtnClick = {
+                        navController.navigate(Navigasi.Detail.name)
+                    }
+                )
+            }
+            composable (route = Navigasi.Detail.name){
+                TampilData (
+                    onBackBtnClick = {cancelAndBackToHalaman(navController)},
+                    onformBtnClick = { navController.navigate(Navigasi.Fromulir.name)}
+                )
+            }
+            composable (route = Navigasi.Fromulir.name){
+                Formulir (
+                    modifier = Modifier,
+                    onBackBtnClick = {cancelAndBackToDetail(navController)
+                    }
+                )
+            }
         }
     }
 }

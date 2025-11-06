@@ -45,7 +45,7 @@ fun TampilData (
         Pair(stringResource(id = R.string.alamat), "Di Hati mu")
     )
     Scaffold(
-        modifier = Modifier.padding(top = 70.dp),
+        modifier = Modifier,
         {
             TopAppBar(
                 title = {
@@ -91,7 +91,7 @@ fun TampilData (
             Button(
                 modifier = Modifier.padding(horizontal = 50.dp)
                     .width(width = 450.dp),
-                onClick = onBackBtnClick
+                onClick = onformBtnClick
             ) {
                 Text(stringResource(id = R.string.form))
             }
