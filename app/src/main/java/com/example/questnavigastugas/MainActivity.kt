@@ -11,6 +11,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import com.example.questnavigastugas.View.Formulir
 import com.example.questnavigastugas.View.HalamanUtama
 import com.example.questnavigastugas.View.TampilData
 import com.example.questnavigastugas.ui.theme.QuestNavigasTugasTheme
@@ -22,10 +23,8 @@ class MainActivity : ComponentActivity() {
         setContent {
             QuestNavigasTugasTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    TampilData(
-                        modifier = Modifier.padding(innerPadding),
-                        onformBtnClick = {},
-                        onBackBtnClick = {}
+                    Formulir(
+                        modifier = Modifier.padding(innerPadding)
                     )
                 }
             }
