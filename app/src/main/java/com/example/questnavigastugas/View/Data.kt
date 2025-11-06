@@ -87,7 +87,14 @@ fun TampilData (
             ) {
                 Text(stringResource(id = R.string.back))
             }
-
+            Spacer(modifier = Modifier.height(height = 30.dp))
+            Button(
+                modifier = Modifier.padding(horizontal = 50.dp)
+                    .width(width = 450.dp),
+                onClick = onBackBtnClick
+            ) {
+                Text(stringResource(id = R.string.form))
+            }
         }
     }
 }
