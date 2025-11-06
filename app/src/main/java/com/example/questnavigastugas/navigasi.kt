@@ -21,16 +21,27 @@ fun DataApp (
     navController: NavHostController = rememberNavController(),
     modifier: Modifier
 ) {
-    Scaffold {
-        isiRuang ->
+    Scaffold { isiRuang ->
         NavHost(
-            navController =navController,
+            navController = navController,
             startDestination = Navigasi.Halaman.name,
             modifier = Modifier.padding(isiRuang)
-        ){
-    composable (route = Navigasi.Halaman.name){
+        ) {
+            composable(route = Navigasi.Halaman.name) {
+                HalamanUtama(
+                    OnSubmitBtnClick = {
+                        navController.navigate(Navigasi.Detail.name)
+                    }
+                )
+            }
+            composable (route = Navigasi.Detail.name){
+                TampilData(
+                    OnBackBtnClick = {cancelAndBackToHalaman(navController)},
+                    OnFormBtnClick = { Navigasi.Fromulir.name}
+                )
+            }
 
-}
         }
     }
 }
+
