@@ -152,6 +152,14 @@ fun Formulir (modifier: Modifier) {
                 modifier = Modifier.padding(top = 10.dp)
                     .padding(horizontal = 20.dp))
             Spacer(modifier= Modifier.height(height = 10.dp))
+            OutlinedTextField(
+                value = "",
+                singleLine = true,
+                modifier = Modifier.width(width = 400.dp)
+                    .padding(horizontal = 10.dp),
+                label = {Text(text = "Alamat",
+                    modifier = Modifier.padding(start = 5.dp))},
+                onValueChange = {})
         }
     }
 }
