@@ -9,9 +9,11 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -77,6 +79,16 @@ fun Formulir (modifier: Modifier) {
                 color = Color.Black,
                 modifier = Modifier.padding(top = 10.dp)
                     .padding(horizontal = 20.dp))
+            Spacer(modifier= Modifier.height(height = 10.dp))
+            OutlinedTextField(
+                value = "",
+                singleLine = true,
+                modifier = Modifier.width(width = 400.dp)
+                    .padding(horizontal = 10.dp),
+                label = {Text(text = "Isi Nama Lengkap",
+                    modifier = Modifier.padding(start = 5.dp))},
+                onValueChange = {
+                })
         }
     }
 }
